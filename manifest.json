@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "mods": [
+    {
+      "name": "Basic Helicopter",
+      "version": "1.0.0",
+      "filename": "HELI01_P.pak",
+      "url": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/v1.0.0/HELI01_P.pak",
+      "sha256": "40A07735401AFAA9988AE813827F1F8CF2FF5B655574C3F605EBC4BAC646A0D0"
+    }
+  ]
+}
