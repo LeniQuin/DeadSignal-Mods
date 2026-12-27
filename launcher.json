@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "downloadUrl": "",
-    "sha256": "",
+    "downloadUrl": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/launcher-v1.0.0/SCUMLauncher.exe",
+    "sha256": "6AF85AE0E1591A91E8218272254952CA04BB848BBF8081B069F0E16807ECD472",
     "changelog": "Erste Version des DEAD SIGNAL Launchers."
 }
