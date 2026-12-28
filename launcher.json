@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "downloadUrl": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/launcher-v1.0.2/SCUMLauncher.exe",
-  "sha256": "5EDB09E289E3ED0E91D2DC4D3FF2710FCAE342C169E5264115EF86382BCF666B",
-  "changelog": "Verbesserte Statusanzeigen, dynamische Versionsnummern und verständlichere Fehlermeldungen."
+  "version": "1.0.3",
+  "downloadUrl": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/launcher-v1.0.3/SCUMLauncher.exe",
+  "sha256": "39337DA508B767CDFBB60520275055F05583054288E1861493479DDA0262B81A",
+  "changelog": "Neues Launcher-Design, individuelles Logo, atmosphärischer Hintergrund, leuchtende Buttons und überarbeiteter Fortschrittsbalken."
 }
