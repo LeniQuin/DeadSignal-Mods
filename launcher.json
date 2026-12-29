@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "downloadUrl": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/launcher-v1.0.4/SCUMLauncher.exe",
-  "sha256": "E5899FF1BED1CC0EDB2484519AAA2E333D20567E6E2505BC3824C0D92CCA1854",
-  "changelog": "Interactive Map & Minimap integriert. Automatische ZIP-Erkennung, Mod-Installation und SHA256-Verifizierung. Basic Helicopter weiterhin unterstützt."
+  "version": "1.0.5",
+  "downloadUrl": "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/launcher-v1.0.5/SCUMLauncher.exe",
+  "sha256": "8E28FD1F71F47214A397E5390627F1C7EB68D59B4205863680D076648E5C1E52",
+  "changelog": "Neues Modpack mit 9 Mods, dynamische Mod-Verwaltung, manuelle Nexus-Downloads, automatische ZIP-Installation und optimiertes Launcher-Layout."
 }
