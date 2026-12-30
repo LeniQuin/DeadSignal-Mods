@@ -1,0 +1,109 @@
+﻿{
+    "version":  "1.2.0",
+    "mods":  [
+                 {
+                     "name":  "Basic Helicopter",
+                     "version":  "1.0.0",
+                     "filename":  "HELI01_P.pak",
+                     "url":  "https://github.com/LeniQuin/DeadSignal-Mods/releases/download/v1.0.0/HELI01_P.pak",
+                     "sha256":  "40A07735401AFAA9988AE813827F1F8CF2FF5B655574C3F605EBC4BAC646A0D0",
+                     "manualDownload":  false
+                 },
+                 {
+                     "name":  "Interactive Map \u0026 Minimap",
+                     "version":  "0.7.6",
+                     "filename":  "SCUM_MapWidget_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/388?tab=files",
+                     "sha256":  "8844B5C5AC109E3B965A08ADF11D19DF73AB9BE7A51CE791B2245C814DB63264",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Solar Panel",
+                     "version":  "1.0",
+                     "filename":  "SolarPanelMOD-byKZ.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/201?tab=files",
+                     "sha256":  "ED6F56ACF2AEC7CBE995268846DA4C16E0C57957232DDAF79680A6D6C5812384",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Improvised Refinery",
+                     "version":  "1.0",
+                     "filename":  "ImprovisedRefineryMOD-byKZ.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/200?tab=files",
+                     "sha256":  "67EED333C8A4F2069CABAF4E542086C6C0BE1B9257FF65654FE73846C3A25DA1",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Craftable Refrigerator",
+                     "version":  "1.0.0",
+                     "filename":  "Craftable_Refrigerator_v1.0.0_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/182?tab=files",
+                     "sha256":  "D20AFE9D02D5AC3B1AE9D7C07D4D443FA04A2EF256BA7BFFF0C580D2C547D304",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Elevator",
+                     "version":  "1.0",
+                     "filename":  "ElevatorMOD-byKZ.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/358?tab=files",
+                     "sha256":  "527FA80AF28EAA00817E71ABB1C160E08BE7096870A845FA2ECE635403E5C3FD",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Military Camos",
+                     "version":  "2.0",
+                     "filename":  "MilitaryShadersTextures_Rework_V2_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/304?tab=files",
+                     "sha256":  "F90ED5CDA8EAAA09F2DD42C6D6D3365135B717387A3646A78AC5E8C38CB726E4",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "Military Trousers",
+                     "version":  "1.0",
+                     "filename":  "Military_Trousers_Rework_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/325?tab=files",
+                     "sha256":  "68F0876134C457AF0CD4E9153A2B7B6FE7FED9A94C69456EB36B3BDDC31327A4",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "HomyPack Auto",
+                     "version":  "1.1",
+                     "filename":  "pakchunk900-Kruz100_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/448?tab=files",
+                     "sha256":  "215B3D8D9B38E5ED44C4F8B4F81FB8FE3F7EBA3BD43081B24C1F01ECBE054D4F",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "HomyPack Kruz Loot",
+                     "version":  "1.1",
+                     "filename":  "pakchunk901-Kruz100_Loot_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/448?tab=files",
+                     "sha256":  "5B3CC591C6610A888A1451020E2D6D15F8C3986A43E374481B7BC041B7D786F2",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "HomyPack Kruz Spawn",
+                     "version":  "1.1",
+                     "filename":  "pakchunk902-Kruz100_Spawn_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/448?tab=files",
+                     "sha256":  "083D2089FBE5A84C8AC53281ED9A78984E04BDC9A59CCE61BB122D40C8B32FAE",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "HomyPack Audi Spawn",
+                     "version":  "1.1",
+                     "filename":  "pakchunk903-A6C4_Spawn_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/448?tab=files",
+                     "sha256":  "1C62372706FB110F54468FCD98D9A0972EE53D2350D41692EA60F1D53152EAB0",
+                     "manualDownload":  true
+                 },
+                 {
+                     "name":  "HomyPack Audi Loot",
+                     "version":  "1.1",
+                     "filename":  "pakchunk904-A6C4_Loot_P.pak",
+                     "url":  "https://www.nexusmods.com/scum/mods/448?tab=files",
+                     "sha256":  "EF960123DD1B9C9705EF1D177FCD4FCB569534F31B1BBC3CDD577BE2130E799D",
+                     "manualDownload":  true
+                 }
+             ]
+}
